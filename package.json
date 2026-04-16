@@ -1,5 +1,5 @@
 {
-  "name": "@intelligentelectron/universal-netlist",
+  "name": "@iflow-mcp/intelligentelectron-universal-netlist",
   "version": "0.1.3",
   "description": "MCP server for netlist parsing and circuit analysis",
   "type": "module",
@@ -20,7 +20,7 @@
     }
   },
   "bin": {
-    "universal-netlist": "./dist/index.js"
+    "iflow-mcp-intelligentelectron-universal-netlist": "./dist/index.js"
   },
   "scripts": {
     "setup": "git submodule update --init --recursive",
